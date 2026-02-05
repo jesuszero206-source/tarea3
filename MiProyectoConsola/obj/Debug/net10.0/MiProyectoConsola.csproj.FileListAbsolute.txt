@@ -1,0 +1,15 @@
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.GeneratedMSBuildEditorConfig.editorconfig
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.AssemblyInfoInputs.cache
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.AssemblyInfo.cs
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.csproj.CoreCompileInputs.cache
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.sourcelink.json
+C:\codedeprueba\MiProyectoConsola\bin\Debug\net10.0\MiProyectoConsola.exe
+C:\codedeprueba\MiProyectoConsola\bin\Debug\net10.0\MiProyectoConsola.deps.json
+C:\codedeprueba\MiProyectoConsola\bin\Debug\net10.0\MiProyectoConsola.runtimeconfig.json
+C:\codedeprueba\MiProyectoConsola\bin\Debug\net10.0\MiProyectoConsola.dll
+C:\codedeprueba\MiProyectoConsola\bin\Debug\net10.0\MiProyectoConsola.pdb
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.dll
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\refint\MiProyectoConsola.dll
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.pdb
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\MiProyectoConsola.genruntimeconfig.cache
+C:\codedeprueba\MiProyectoConsola\obj\Debug\net10.0\ref\MiProyectoConsola.dll
